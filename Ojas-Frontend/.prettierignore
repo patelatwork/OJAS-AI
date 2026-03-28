@@ -1,0 +1,10 @@
+/node_modules
+*.env
+.env
+.vscode-test
+public
+build
+/.vscode
+/dist
+.next
+.turbo

@@ -5,7 +5,7 @@
 <!-- 📸 PHOTO PLACEMENT 1: Add your title/hero slide screenshot here -->
 <!-- Replace the line below with: ![Ojas.ai Banner](./assets/banner.png) -->
 <!-- Recommended: Export slide 1 from the PPT as a PNG and save to /assets/banner.png -->
-![Banner Placeholder](https://via.placeholder.com/1200x400/1a2e2a/7fbf9e?text=Ojas.ai+—+Ayurvedic+SLM+for+Bharat)
+
 
 [![Theme](https://img.shields.io/badge/Theme-Healthcare%20%26%20AI-brightgreen)](https://github.com/patelatwork/OJAS-AI)
 [![Event](https://img.shields.io/badge/Event-IIIT%20Sri%20City%20IdeaVerse%202026-blue)](https://github.com/patelatwork/OJAS-AI)
